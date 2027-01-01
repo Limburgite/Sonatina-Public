@@ -1,0 +1,17 @@
+[package]
+license.workspace = true
+name = "ams-dsp"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+authors.workspace = true
+
+[dependencies]
+ams-core.workspace = true
+serde.workspace = true
+ebur128.workspace = true
+rubato.workspace = true
+realfft = "3"
+
+[dev-dependencies]
+serde_json.workspace = true

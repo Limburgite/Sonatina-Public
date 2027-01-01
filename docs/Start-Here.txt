@@ -1,0 +1,27 @@
+Sonatina Desktop   /   Windows x64
+https://github.com/Limburgite/Sonatina-Public
+ACE Music   https://acemusic.ai
+
+Extract all files to a short, writable folder on an NTFS disk.
+Open Sonatina.exe for editing. WAV export works without additional codecs.
+
+To compose locally with ACE Music v1 Flash, close the app and open
+Setup-Flash.cmd. Read licenses/ACE-Music-LICENSE.txt, including section 5
+and Exhibit A. Type YES only if you agree. Select a runtime or press Enter.
+Reserve 22 GB free. Setup downloads 8.59 GB of model files plus dependencies.
+Rerun to resume. After installation, open Sonatina.exe directly.
+
+Choose Compose and select Instrumental or enter your own lyrics with
+AI lyrics off. Start with one short version. CPU rendering can be slow.
+Lyric writing, lyric recognition, source separation and FFmpeg are separate.
+See https://github.com/Limburgite/Sonatina-Public/blob/main/docs/setup.md
+
+解压全部文件到较短、可写的 NTFS 目录。运行 Sonatina.exe 即可编辑和导出 WAV。
+
+首次使用本地作曲，请先关闭软件，再双击 Setup-Flash.cmd。请阅读模型协议第 5 节及附件 A，
+同意后输入 YES，按回车使用建议配置。预留 22 GB 空间，联网下载模型和运行库。
+下载中断后重新打开安装程序即可续传。安装完成后可直接打开 Sonatina.exe 离线作曲。
+
+进入作曲页，先选纯音乐，或关闭 AI 作词后输入自己的歌词。建议先生成一个短版本。
+自动作词、歌词识别、人声分离和其他编码器需要单独配置。详细说明见
+https://github.com/Limburgite/Sonatina-Public/blob/main/docs/languages/zh-Hans.md

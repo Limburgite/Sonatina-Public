@@ -1,0 +1,10 @@
+Sonatina Desktop
+Copyright 2026 Limburgite Inc. and Sonatina contributors
+
+Original Sonatina source is distributed under the Apache License, Version 2.0.
+OpenCC 1.1.9 dictionary data is adapted under Apache-2.0. Attribution, license
+and modifications are described in crates/ams-sing/data/opencc/.
+
+ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.
+ACE Music https://acemusic.ai
+Weights are obtained separately. See the upstream model terms and use policy.

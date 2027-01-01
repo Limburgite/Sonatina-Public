@@ -1,0 +1,27 @@
+[package]
+license.workspace = true
+name = "ams-cli"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "ams"
+path = "src/main.rs"
+
+[dependencies]
+ams-core.workspace = true
+ams-media.workspace = true
+ams-dsp.workspace = true
+ams-project.workspace = true
+ams-render.workspace = true
+ams-engine.workspace = true
+ams-infer.workspace = true
+ams-stems.workspace = true
+ams-sing.workspace = true
+ams-tune.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+ctrlc.workspace = true
+serde_json.workspace = true

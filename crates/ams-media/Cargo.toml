@@ -1,0 +1,24 @@
+[package]
+license.workspace = true
+name = "ams-media"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+authors.workspace = true
+
+[dependencies]
+ams-core.workspace = true
+hound.workspace = true
+flacenc.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(not(target_os = "android"))'.dependencies]
+symphonia.workspace = true
+
+# The same without AAC: the phone app reads AAC with the decoder the phone
+# itself brings (mobile/android, Decode.kt) and carries none of its own.
+[target.'cfg(target_os = "android")'.dependencies]
+symphonia = { version = "0.5", features = ["all-formats", "adpcm", "alac", "flac", "mp1", "mp2", "mp3", "pcm", "vorbis"] }
+
+[dev-dependencies]
+tempfile.workspace = true

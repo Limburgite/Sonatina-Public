@@ -1,0 +1,16 @@
+[package]
+license.workspace = true
+name = "ams-render"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+authors.workspace = true
+
+[dependencies]
+ams-core.workspace = true
+ams-dsp.workspace = true
+ams-project.workspace = true
+
+[dev-dependencies]
+ams-media.workspace = true
+tempfile.workspace = true

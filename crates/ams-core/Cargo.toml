@@ -1,0 +1,19 @@
+[package]
+license.workspace = true
+name = "ams-core"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+authors.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+# Checking the program's own components and packages (both already used
+# elsewhere in the workspace: no new packages).
+sha2 = "0.10"
+flate2 = "1"
+
+[dev-dependencies]
+tempfile.workspace = true

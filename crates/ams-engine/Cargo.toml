@@ -1,0 +1,30 @@
+[package]
+license.workspace = true
+name = "ams-engine"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+authors.workspace = true
+
+[dependencies]
+ams-core.workspace = true
+ams-media.workspace = true
+ams-dsp.workspace = true
+cpal.workspace = true
+rtrb.workspace = true
+hound.workspace = true
+
+# Android only: cpal's own Android back end asks for no low-latency stream
+# (src/host.rs). The version cpal uses too.
+[target.'cfg(target_os = "android")'.dependencies]
+oboe = "0.6"
+
+[features]
+native-asio = []
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "=0.58.0", features = [
+  "Win32_Foundation", "Win32_Media_Audio", "Win32_System_Com",
+  "Win32_UI_Shell_PropertiesSystem", "Win32_System_Threading",
+  "Win32_Security", "Win32_System_Performance"
+] }

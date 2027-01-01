@@ -1,0 +1,22 @@
+[package]
+license.workspace = true
+name = "ams-share"
+description = "Songs from one Sonatina to another in the same network"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+authors.workspace = true
+
+[dependencies]
+ams-core.workspace = true
+ams-project.workspace = true
+ams-sing.workspace = true
+blake3.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+ring = "0.17"
+if-addrs = "0.13"
+
+[dev-dependencies]
+ams-media.workspace = true

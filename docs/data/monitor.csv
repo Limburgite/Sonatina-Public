@@ -1,0 +1,37 @@
+path,scenario,mean_ms,max_p99_ms,max_ms,voice_gaps,lost_ms,music_gaps,reported_ms
+combined,"10 ms / 10 ms, one clock",29.15,34.93,35.00,1,10.0,0,19.15
+combined,"10 ms / 10 ms, one clock, late wake-ups",31.13,40.37,40.37,12,194.2,0,20.67
+combined,"3 ms / 3 ms, one clock",12.75,14.09,14.09,4,22.7,0,9.93
+combined,"2.7 ms / 2.7 ms, one clock, late wake-ups",15.44,24.09,24.10,26,179.8,5,12.34
+combined,10 ms mic / 2.7 ms out,19.86,20.26,20.26,0,0.0,0,17.31
+combined,2.7 ms mic / 10 ms out,26.55,26.88,26.88,0,0.0,0,16.64
+combined,44.1 kHz 10 ms mic / 48 kHz 10 ms,29.17,34.94,35.01,1,10.0,0,19.16
+combined,"10 ms / 10 ms, two clocks +50 ppm, 7 min",29.64,34.45,34.59,0,0.0,0,19.70
+combined,"10 ms / 10 ms, two clocks -50 ppm, 7 min",28.84,33.62,33.72,0,0.0,0,18.89
+combined,"10 ms / 10 ms, two clocks +200 ppm, 7 min",30.56,35.00,35.22,0,0.0,0,20.61
+combined,"10 ms / 10 ms, two clocks -200 ppm, 7 min",28.67,35.76,36.10,4,46.2,0,18.72
+combined,"3 ms / 3 ms, two clocks +100 ppm, 2 min",13.62,14.91,14.98,0,0.0,0,10.59
+combined,microphone stands still 60 ms at 15 s,28.62,30.62,30.63,1,49.0,0,18.62
+combined,output stands still 120 ms at 15 s,33.93,38.97,196.17,1,18.5,11,23.25
+separate,"10 ms / 10 ms, one clock",18.11,22.87,22.87,0,0.0,0,18.05
+separate,"10 ms / 10 ms, one clock, late wake-ups",19.86,27.55,27.59,8,151.6,0,19.52
+separate,"3 ms / 3 ms, one clock",7.76,9.18,9.18,0,0.0,0,7.63
+separate,"2.7 ms / 2.7 ms, one clock, late wake-ups",10.84,19.15,196.95,60,260.5,7,9.91
+separate,10 ms mic / 2.7 ms out,15.18,15.60,15.61,0,0.0,0,15.08
+separate,2.7 ms mic / 10 ms out,15.49,15.87,15.87,0,0.0,0,15.41
+separate,44.1 kHz 10 ms mic / 48 kHz 10 ms,18.13,22.88,22.88,0,0.0,0,18.09
+separate,"10 ms / 10 ms, two clocks +50 ppm, 7 min",18.94,23.74,23.87,0,0.0,0,18.86
+separate,"10 ms / 10 ms, two clocks -50 ppm, 7 min",17.92,22.73,22.82,0,0.0,0,17.84
+separate,"10 ms / 10 ms, two clocks +200 ppm, 7 min",19.73,24.22,24.42,0,0.0,0,19.65
+separate,"10 ms / 10 ms, two clocks -200 ppm, 7 min",17.81,22.08,22.28,0,0.0,0,17.73
+separate,"3 ms / 3 ms, two clocks +100 ppm, 2 min",8.82,10.16,10.27,0,0.0,0,8.79
+separate,microphone stands still 60 ms at 15 s,15.82,16.61,16.62,1,59.5,0,15.77
+separate,output stands still 120 ms at 15 s,16.29,16.61,16.62,1,120.0,11,16.17
+exclusive,"exclusive 144/144, one clock",9.80,11.24,11.25,3,22.5,0,9.88
+exclusive,"exclusive 144/144, one clock, late wake-ups",12.35,20.15,20.17,43,345.5,59,12.43
+exclusive,"exclusive 144/144, +100 ppm",10.57,12.10,12.32,3,19.5,0,10.63
+exclusive,"exclusive 144/144, -100 ppm",9.42,13.53,13.77,6,44.1,0,9.49
+exclusive,"exclusive 480/480, one clock",27.13,32.04,32.25,1,12.9,0,27.21
+exclusive,"exclusive 480/480, one clock, late wake-ups",27.79,38.74,38.85,4,69.4,0,27.94
+exclusive,"exclusive 480/480, +100 ppm",28.02,32.91,33.11,1,12.9,0,28.08
+exclusive,"exclusive 480/480, -100 ppm",26.80,33.91,34.16,3,34.8,0,26.87

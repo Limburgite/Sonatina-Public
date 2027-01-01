@@ -1,0 +1,20 @@
+[package]
+license.workspace = true
+name = "ams-project"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+authors.workspace = true
+
+[dependencies]
+ams-core.workspace = true
+ams-media.workspace = true
+ams-dsp.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+blake3.workspace = true
+uuid.workspace = true
+hound.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

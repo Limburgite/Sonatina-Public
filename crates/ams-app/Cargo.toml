@@ -1,0 +1,37 @@
+[package]
+license.workspace = true
+name = "ams-app"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "Sonatina"
+path = "src/main.rs"
+
+[dependencies]
+ams-core.workspace = true
+ams-dsp.workspace = true
+ams-media.workspace = true
+ams-project.workspace = true
+ams-render.workspace = true
+ams-engine.workspace = true
+ams-infer.workspace = true
+ams-sing.workspace = true
+ams-share.workspace = true
+ams-stems.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+eframe = "0.31"
+rfd = "0.15"
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+tempfile.workspace = true
+
+[target.'cfg(all(windows, target_pointer_width = "64"))'.dependencies]
+windows = { version = "=0.58.0", features = [
+  "Win32_Foundation", "Win32_System_WinRT", "Win32_UI_Shell",
+  "Win32_Graphics_Dxgi", "Win32_Graphics_Dxgi_Common", "Win32_Security", "Win32_System_JobObjects",
+  "Win32_System_Performance", "Win32_System_SystemInformation", "Win32_System_Threading"
+] }

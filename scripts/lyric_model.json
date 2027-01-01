@@ -1,0 +1,13 @@
+{
+  "name": "Gemma 4 E4B, 4 bit",
+  "file": "gemma-4-E4B-it-qat-UD-Q4_K_XL.gguf",
+  "size": 4215695776,
+  "sha256": "df0fd4ee07072c607c29a0a1cb4f98918426cca12f45a2776bdd6ee6d09a4de3",
+  "source": "https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF",
+  "graphics": {
+    "file": "vulkan/ggml-vulkan.dll",
+    "size": 43320832,
+    "sha256": "398af643eab9cb68af95963c3f35852cd36f1a2f78ab6f05f9f0055029ded7cd",
+    "source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12977"
+  }
+}

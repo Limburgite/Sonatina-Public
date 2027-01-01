@@ -1,0 +1,19 @@
+[package]
+license.workspace = true
+name = "ams-infer"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+authors.workspace = true
+
+[dependencies]
+ams-core.workspace = true
+ams-dsp.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+realfft = "3"
+sha2 = "0.10"
+ort = { version = "=2.0.0-rc.15", default-features = false, features = ["std", "load-dynamic", "directml"] }
+
+[dev-dependencies]
+tempfile.workspace = true
