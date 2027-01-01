@@ -1,10 +1,12 @@
 # Sonatina Desktop · 在电脑上练唱、修音、混音与创作
 
-[English](../../README.md) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Português (Brasil)](pt-BR.md)
+[English](../../README.md#english) · **简体中文** · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [한국어](ko.md) · [Deutsch](de.md) · [Español](es.md) · [Français](fr.md) · [Português (Brasil)](pt-BR.md)
 
 [**下载 Windows x64 便携版**](https://github.com/Limburgite/Sonatina-Public/releases/download/v0.1.4/Sonatina-Desktop-0.1.4-Windows-x64.zip) · [SHA-256](https://github.com/Limburgite/Sonatina-Public/releases/tag/v0.1.4) · [ACE Music](https://acemusic.ai)
 
 Sonatina 把一次演唱从练习到成品的操作放进同一份工程。你可以听着原唱练一句，在不改变原始录音的前提下修改一个音符，再把人声、伴奏与和声放在同一时间轴上混音。也可以从自己写的歌词或一段编曲要求开始，使用本机模型生成新的歌曲草稿。
+
+[详细操作指南](../../README.md#sing) · [耳返设置](../../README.md#monitor) · [实时修音](../../README.md#live-tuning) · [延迟排查](../../README.md#latency) · [作词与作曲](../../README.md#compose) · [实测结果](../../README.md#evidence)
 
 ![多轨编排界面，右侧是选中轨道的参数，下方是增益自动化](../images/arrange.png)
 
